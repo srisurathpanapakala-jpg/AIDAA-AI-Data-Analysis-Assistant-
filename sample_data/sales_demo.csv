@@ -1,0 +1,481 @@
+Date,Region,Product,Sales,Quantity,Profit
+01/01/2025,North,Notebook,200,1,30.0
+01/01/2025,South,Desk Lamp,900,3,153.0
+01/01/2025,East,USB Hub,2000,5,380.0
+01/01/2025,West,Office Chair,3500,7,525.0
+02/01/2025,North,Desk Lamp,1250,4,187.5
+02/01/2025,South,USB Hub,2450,6,416.5
+02/01/2025,East,Office Chair,4050,8,769.5
+02/01/2025,West,Backpack,650,1,97.5
+03/01/2025,North,USB Hub,2900,7,435.0
+03/01/2025,South,Office Chair,4600,9,782.0
+03/01/2025,East,Backpack,1300,2,247.0
+03/01/2025,West,Notebook,900,4,135.0
+04/01/2025,North,Office Chair,650,1,97.5
+04/01/2025,South,Backpack,1950,3,331.5
+04/01/2025,East,Notebook,1150,5,218.5
+04/01/2025,West,Desk Lamp,2250,7,337.5
+05/01/2025,North,Backpack,2600,4,390.0
+05/01/2025,South,Notebook,1400,6,238.0
+05/01/2025,East,Desk Lamp,2600,8,494.0
+05/01/2025,West,USB Hub,600,1,90.0
+06/01/2025,North,Notebook,1650,7,247.5
+06/01/2025,South,Desk Lamp,2950,9,501.5
+06/01/2025,East,USB Hub,1050,2,199.5
+06/01/2025,West,Office Chair,2250,4,337.5
+07/01/2025,North,Desk Lamp,600,1,90.0
+07/01/2025,South,USB Hub,1500,3,255.0
+07/01/2025,East,Office Chair,2800,5,532.0
+07/01/2025,West,Backpack,4500,7,675.0
+08/01/2025,North,USB Hub,1950,4,292.5
+08/01/2025,South,Office Chair,3350,6,569.5
+08/01/2025,East,Backpack,5150,8,978.5
+08/01/2025,West,Notebook,550,1,82.5
+09/01/2025,North,Office Chair,3500,7,525.0
+09/01/2025,South,Backpack,5400,9,918.0
+09/01/2025,East,Notebook,400,2,76.0
+09/01/2025,West,Desk Lamp,1200,4,180.0
+10/01/2025,North,Backpack,650,1,97.5
+10/01/2025,South,Notebook,650,3,110.5
+10/01/2025,East,Desk Lamp,1550,5,294.5
+10/01/2025,West,USB Hub,2850,7,427.5
+11/01/2025,North,Notebook,900,4,135.0
+11/01/2025,South,Desk Lamp,1900,6,323.0
+11/01/2025,East,USB Hub,3300,8,627.0
+11/01/2025,West,Office Chair,600,1,90.0
+12/01/2025,North,Desk Lamp,2250,7,337.5
+12/01/2025,South,USB Hub,3750,9,637.5
+12/01/2025,East,Office Chair,1150,2,218.5
+12/01/2025,West,Backpack,2550,4,382.5
+13/01/2025,North,USB Hub,600,1,90.0
+13/01/2025,South,Office Chair,1700,3,289.0
+13/01/2025,East,Backpack,3200,5,608.0
+13/01/2025,West,Notebook,1600,7,240.0
+14/01/2025,North,Office Chair,2250,4,337.5
+14/01/2025,South,Backpack,3850,6,654.5
+14/01/2025,East,Notebook,1850,8,351.5
+14/01/2025,West,Desk Lamp,550,1,82.5
+15/01/2025,North,Backpack,4500,7,675.0
+15/01/2025,South,Notebook,2100,9,357.0
+15/01/2025,East,Desk Lamp,900,2,171.0
+15/01/2025,West,USB Hub,1900,4,285.0
+16/01/2025,North,Notebook,550,1,82.5
+16/01/2025,South,Desk Lamp,1250,3,212.5
+16/01/2025,East,USB Hub,2350,5,446.5
+16/01/2025,West,Office Chair,3850,7,577.5
+17/01/2025,North,Desk Lamp,1200,4,180.0
+17/01/2025,South,USB Hub,2400,6,408.0
+17/01/2025,East,Office Chair,4000,8,760.0
+17/01/2025,West,Backpack,600,1,90.0
+18/01/2025,North,USB Hub,2850,7,427.5
+18/01/2025,South,Office Chair,4550,9,773.5
+18/01/2025,East,Backpack,1250,2,237.5
+18/01/2025,West,Notebook,850,4,127.5
+19/01/2025,North,Office Chair,600,1,90.0
+19/01/2025,South,Backpack,1900,3,323.0
+19/01/2025,East,Notebook,1100,5,209.0
+19/01/2025,West,Desk Lamp,2200,7,330.0
+20/01/2025,North,Backpack,2550,4,382.5
+20/01/2025,South,Notebook,1350,6,229.5
+20/01/2025,East,Desk Lamp,2550,8,484.5
+20/01/2025,West,USB Hub,550,1,82.5
+21/01/2025,North,Notebook,1600,7,240.0
+21/01/2025,South,Desk Lamp,2900,9,493.0
+21/01/2025,East,USB Hub,1000,2,190.0
+21/01/2025,West,Office Chair,2200,4,330.0
+22/01/2025,North,Desk Lamp,550,1,82.5
+22/01/2025,South,USB Hub,1450,3,246.5
+22/01/2025,East,Office Chair,2750,5,522.5
+22/01/2025,West,Backpack,4450,7,667.5
+23/01/2025,North,USB Hub,1900,4,285.0
+23/01/2025,South,Office Chair,3300,6,561.0
+23/01/2025,East,Backpack,5100,8,969.0
+23/01/2025,West,Notebook,500,1,75.0
+24/01/2025,North,Office Chair,3850,7,577.5
+24/01/2025,South,Backpack,5750,9,977.5
+24/01/2025,East,Notebook,750,2,142.5
+24/01/2025,West,Desk Lamp,1550,4,232.5
+25/01/2025,North,Backpack,600,1,90.0
+25/01/2025,South,Notebook,600,3,102.0
+25/01/2025,East,Desk Lamp,1500,5,285.0
+25/01/2025,West,USB Hub,2800,7,420.0
+26/01/2025,North,Notebook,850,4,127.5
+26/01/2025,South,Desk Lamp,1850,6,314.5
+26/01/2025,East,USB Hub,3250,8,617.5
+26/01/2025,West,Office Chair,550,1,82.5
+27/01/2025,North,Desk Lamp,2200,7,330.0
+27/01/2025,South,USB Hub,3700,9,629.0
+27/01/2025,East,Office Chair,1100,2,209.0
+27/01/2025,West,Backpack,2500,4,375.0
+28/01/2025,North,USB Hub,550,1,82.5
+28/01/2025,South,Office Chair,1650,3,280.5
+28/01/2025,East,Backpack,3150,5,598.5
+28/01/2025,West,Notebook,1550,7,232.5
+29/01/2025,North,Office Chair,2200,4,330.0
+29/01/2025,South,Backpack,3800,6,646.0
+29/01/2025,East,Notebook,1800,8,342.0
+29/01/2025,West,Desk Lamp,500,1,75.0
+30/01/2025,North,Backpack,4450,7,667.5
+30/01/2025,South,Notebook,2050,9,348.5
+30/01/2025,East,Desk Lamp,850,2,161.5
+30/01/2025,West,USB Hub,1850,4,277.5
+31/01/2025,North,Notebook,500,1,75.0
+31/01/2025,South,Desk Lamp,1200,3,204.0
+31/01/2025,East,USB Hub,2300,5,437.0
+31/01/2025,West,Office Chair,3800,7,570.0
+01/02/2025,North,Desk Lamp,1550,4,232.5
+01/02/2025,South,USB Hub,2750,6,467.5
+01/02/2025,East,Office Chair,4350,8,826.5
+01/02/2025,West,Backpack,950,1,142.5
+02/02/2025,North,USB Hub,2800,7,420.0
+02/02/2025,South,Office Chair,4500,9,765.0
+02/02/2025,East,Backpack,1200,2,228.0
+02/02/2025,West,Notebook,800,4,120.0
+03/02/2025,North,Office Chair,550,1,82.5
+03/02/2025,South,Backpack,1850,3,314.5
+03/02/2025,East,Notebook,1050,5,199.5
+03/02/2025,West,Desk Lamp,2150,7,322.5
+04/02/2025,North,Backpack,2500,4,375.0
+04/02/2025,South,Notebook,1300,6,221.0
+04/02/2025,East,Desk Lamp,2500,8,475.0
+04/02/2025,West,USB Hub,500,1,75.0
+05/02/2025,North,Notebook,1550,7,232.5
+05/02/2025,South,Desk Lamp,2850,9,484.5
+05/02/2025,East,USB Hub,950,2,180.5
+05/02/2025,West,Office Chair,2150,4,322.5
+06/02/2025,North,Desk Lamp,500,1,75.0
+06/02/2025,South,USB Hub,1400,3,238.0
+06/02/2025,East,Office Chair,2700,5,513.0
+06/02/2025,West,Backpack,4400,7,660.0
+07/02/2025,North,USB Hub,1850,4,277.5
+07/02/2025,South,Office Chair,3250,6,552.5
+07/02/2025,East,Backpack,5050,8,959.5
+07/02/2025,West,Notebook,450,1,67.5
+08/02/2025,North,Office Chair,3800,7,570.0
+08/02/2025,South,Backpack,5700,9,969.0
+08/02/2025,East,Notebook,700,2,133.0
+08/02/2025,West,Desk Lamp,1500,4,225.0
+09/02/2025,North,Backpack,950,1,142.5
+09/02/2025,South,Notebook,950,3,161.5
+09/02/2025,East,Desk Lamp,1850,5,351.5
+09/02/2025,West,USB Hub,3150,7,472.5
+10/02/2025,North,Notebook,800,4,120.0
+10/02/2025,South,Desk Lamp,1800,6,306.0
+10/02/2025,East,USB Hub,3200,8,608.0
+10/02/2025,West,Office Chair,500,1,75.0
+11/02/2025,North,Desk Lamp,2150,7,322.5
+11/02/2025,South,USB Hub,3650,9,620.5
+11/02/2025,East,Office Chair,1050,2,199.5
+11/02/2025,West,Backpack,2450,4,367.5
+12/02/2025,North,USB Hub,500,1,75.0
+12/02/2025,South,Office Chair,1600,3,272.0
+12/02/2025,East,Backpack,3100,5,589.0
+12/02/2025,West,Notebook,1500,7,225.0
+13/02/2025,North,Office Chair,2150,4,322.5
+13/02/2025,South,Backpack,3750,6,637.5
+13/02/2025,East,Notebook,1750,8,332.5
+13/02/2025,West,Desk Lamp,450,1,67.5
+14/02/2025,North,Backpack,4400,7,660.0
+14/02/2025,South,Notebook,2000,9,340.0
+14/02/2025,East,Desk Lamp,800,2,152.0
+14/02/2025,West,USB Hub,1800,4,270.0
+15/02/2025,North,Notebook,450,1,67.5
+15/02/2025,South,Desk Lamp,1150,3,195.5
+15/02/2025,East,USB Hub,2250,5,427.5
+15/02/2025,West,Office Chair,3750,7,562.5
+16/02/2025,North,Desk Lamp,1500,4,225.0
+16/02/2025,South,USB Hub,2700,6,459.0
+16/02/2025,East,Office Chair,4300,8,817.0
+16/02/2025,West,Backpack,900,1,135.0
+17/02/2025,North,USB Hub,3150,7,472.5
+17/02/2025,South,Office Chair,4850,9,824.5
+17/02/2025,East,Backpack,1550,2,294.5
+17/02/2025,West,Notebook,1150,4,172.5
+18/02/2025,North,Office Chair,500,1,75.0
+18/02/2025,South,Backpack,1800,3,306.0
+18/02/2025,East,Notebook,1000,5,190.0
+18/02/2025,West,Desk Lamp,2100,7,315.0
+19/02/2025,North,Backpack,2450,4,367.5
+19/02/2025,South,Notebook,1250,6,212.5
+19/02/2025,East,Desk Lamp,2450,8,465.5
+19/02/2025,West,USB Hub,450,1,67.5
+20/02/2025,North,Notebook,1500,7,225.0
+20/02/2025,South,Desk Lamp,2800,9,476.0
+20/02/2025,East,USB Hub,900,2,171.0
+20/02/2025,West,Office Chair,2100,4,315.0
+21/02/2025,North,Desk Lamp,450,1,67.5
+21/02/2025,South,USB Hub,1350,3,229.5
+21/02/2025,East,Office Chair,2650,5,503.5
+21/02/2025,West,Backpack,4350,7,652.5
+22/02/2025,North,USB Hub,1800,4,270.0
+22/02/2025,South,Office Chair,3200,6,544.0
+22/02/2025,East,Backpack,5000,8,950.0
+22/02/2025,West,Notebook,400,1,60.0
+23/02/2025,North,Office Chair,3750,7,562.5
+23/02/2025,South,Backpack,5650,9,960.5
+23/02/2025,East,Notebook,650,2,123.5
+23/02/2025,West,Desk Lamp,1450,4,217.5
+24/02/2025,North,Backpack,900,1,135.0
+24/02/2025,South,Notebook,900,3,153.0
+24/02/2025,East,Desk Lamp,1800,5,342.0
+24/02/2025,West,USB Hub,3100,7,465.0
+25/02/2025,North,Notebook,1150,4,172.5
+25/02/2025,South,Desk Lamp,2150,6,365.5
+25/02/2025,East,USB Hub,3550,8,674.5
+25/02/2025,West,Office Chair,850,1,127.5
+26/02/2025,North,Desk Lamp,2100,7,315.0
+26/02/2025,South,USB Hub,3600,9,612.0
+26/02/2025,East,Office Chair,1000,2,190.0
+26/02/2025,West,Backpack,2400,4,360.0
+27/02/2025,North,USB Hub,450,1,67.5
+27/02/2025,South,Office Chair,1550,3,263.5
+27/02/2025,East,Backpack,3050,5,579.5
+27/02/2025,West,Notebook,1450,7,217.5
+28/02/2025,North,Office Chair,2100,4,315.0
+28/02/2025,South,Backpack,3700,6,629.0
+28/02/2025,East,Notebook,1700,8,323.0
+28/02/2025,West,Desk Lamp,400,1,60.0
+01/03/2025,North,Backpack,4350,7,652.5
+01/03/2025,South,Notebook,1950,9,331.5
+01/03/2025,East,Desk Lamp,750,2,142.5
+01/03/2025,West,USB Hub,1750,4,262.5
+02/03/2025,North,Notebook,400,1,60.0
+02/03/2025,South,Desk Lamp,1100,3,187.0
+02/03/2025,East,USB Hub,2200,5,418.0
+02/03/2025,West,Office Chair,3700,7,555.0
+03/03/2025,North,Desk Lamp,1450,4,217.5
+03/03/2025,South,USB Hub,2650,6,450.5
+03/03/2025,East,Office Chair,4250,8,807.5
+03/03/2025,West,Backpack,850,1,127.5
+04/03/2025,North,USB Hub,3100,7,465.0
+04/03/2025,South,Office Chair,4800,9,816.0
+04/03/2025,East,Backpack,1500,2,285.0
+04/03/2025,West,Notebook,1100,4,165.0
+05/03/2025,North,Office Chair,850,1,127.5
+05/03/2025,South,Backpack,2150,3,365.5
+05/03/2025,East,Notebook,1350,5,256.5
+05/03/2025,West,Desk Lamp,2450,7,367.5
+06/03/2025,North,Backpack,2400,4,360.0
+06/03/2025,South,Notebook,1200,6,204.0
+06/03/2025,East,Desk Lamp,2400,8,456.0
+06/03/2025,West,USB Hub,400,1,60.0
+07/03/2025,North,Notebook,1450,7,217.5
+07/03/2025,South,Desk Lamp,2750,9,467.5
+07/03/2025,East,USB Hub,850,2,161.5
+07/03/2025,West,Office Chair,2050,4,307.5
+08/03/2025,North,Desk Lamp,400,1,60.0
+08/03/2025,South,USB Hub,1300,3,221.0
+08/03/2025,East,Office Chair,2600,5,494.0
+08/03/2025,West,Backpack,4300,7,645.0
+09/03/2025,North,USB Hub,1750,4,262.5
+09/03/2025,South,Office Chair,3150,6,535.5
+09/03/2025,East,Backpack,4950,8,940.5
+09/03/2025,West,Notebook,350,1,52.5
+10/03/2025,North,Office Chair,3700,7,555.0
+10/03/2025,South,Backpack,5600,9,952.0
+10/03/2025,East,Notebook,600,2,114.0
+10/03/2025,West,Desk Lamp,1400,4,210.0
+11/03/2025,North,Backpack,850,1,127.5
+11/03/2025,South,Notebook,850,3,144.5
+11/03/2025,East,Desk Lamp,1750,5,332.5
+11/03/2025,West,USB Hub,3050,7,457.5
+12/03/2025,North,Notebook,1100,4,165.0
+12/03/2025,South,Desk Lamp,2100,6,357.0
+12/03/2025,East,USB Hub,3500,8,665.0
+12/03/2025,West,Office Chair,800,1,120.0
+13/03/2025,North,Desk Lamp,2450,7,367.5
+13/03/2025,South,USB Hub,3950,9,671.5
+13/03/2025,East,Office Chair,1350,2,256.5
+13/03/2025,West,Backpack,2750,4,412.5
+14/03/2025,North,USB Hub,400,1,60.0
+14/03/2025,South,Office Chair,1500,3,255.0
+14/03/2025,East,Backpack,3000,5,570.0
+14/03/2025,West,Notebook,1400,7,210.0
+15/03/2025,North,Office Chair,2050,4,307.5
+15/03/2025,South,Backpack,3650,6,620.5
+15/03/2025,East,Notebook,1650,8,313.5
+15/03/2025,West,Desk Lamp,350,1,52.5
+16/03/2025,North,Backpack,4300,7,645.0
+16/03/2025,South,Notebook,1900,9,323.0
+16/03/2025,East,Desk Lamp,700,2,133.0
+16/03/2025,West,USB Hub,1700,4,255.0
+17/03/2025,North,Notebook,350,1,52.5
+17/03/2025,South,Desk Lamp,1050,3,178.5
+17/03/2025,East,USB Hub,2150,5,408.5
+17/03/2025,West,Office Chair,3650,7,547.5
+18/03/2025,North,Desk Lamp,1400,4,210.0
+18/03/2025,South,USB Hub,2600,6,442.0
+18/03/2025,East,Office Chair,4200,8,798.0
+18/03/2025,West,Backpack,800,1,120.0
+19/03/2025,North,USB Hub,3050,7,457.5
+19/03/2025,South,Office Chair,4750,9,807.5
+19/03/2025,East,Backpack,1450,2,275.5
+19/03/2025,West,Notebook,1050,4,157.5
+20/03/2025,North,Office Chair,800,1,120.0
+20/03/2025,South,Backpack,2100,3,357.0
+20/03/2025,East,Notebook,1300,5,247.0
+20/03/2025,West,Desk Lamp,2400,7,360.0
+21/03/2025,North,Backpack,2750,4,412.5
+21/03/2025,South,Notebook,1550,6,263.5
+21/03/2025,East,Desk Lamp,2750,8,522.5
+21/03/2025,West,USB Hub,750,1,112.5
+22/03/2025,North,Notebook,1400,7,210.0
+22/03/2025,South,Desk Lamp,2700,9,459.0
+22/03/2025,East,USB Hub,800,2,152.0
+22/03/2025,West,Office Chair,2000,4,300.0
+23/03/2025,North,Desk Lamp,350,1,52.5
+23/03/2025,South,USB Hub,1250,3,212.5
+23/03/2025,East,Office Chair,2550,5,484.5
+23/03/2025,West,Backpack,4250,7,637.5
+24/03/2025,North,USB Hub,1700,4,255.0
+24/03/2025,South,Office Chair,3100,6,527.0
+24/03/2025,East,Backpack,4900,8,931.0
+24/03/2025,West,Notebook,300,1,45.0
+25/03/2025,North,Office Chair,3650,7,547.5
+25/03/2025,South,Backpack,5550,9,943.5
+25/03/2025,East,Notebook,550,2,104.5
+25/03/2025,West,Desk Lamp,1350,4,202.5
+26/03/2025,North,Backpack,800,1,120.0
+26/03/2025,South,Notebook,800,3,136.0
+26/03/2025,East,Desk Lamp,1700,5,323.0
+26/03/2025,West,USB Hub,3000,7,450.0
+27/03/2025,North,Notebook,1050,4,157.5
+27/03/2025,South,Desk Lamp,2050,6,348.5
+27/03/2025,East,USB Hub,3450,8,655.5
+27/03/2025,West,Office Chair,750,1,112.5
+28/03/2025,North,Desk Lamp,2400,7,360.0
+28/03/2025,South,USB Hub,3900,9,663.0
+28/03/2025,East,Office Chair,1300,2,247.0
+28/03/2025,West,Backpack,2700,4,405.0
+29/03/2025,North,USB Hub,750,1,112.5
+29/03/2025,South,Office Chair,1850,3,314.5
+29/03/2025,East,Backpack,3350,5,636.5
+29/03/2025,West,Notebook,1750,7,262.5
+30/03/2025,North,Office Chair,2000,4,300.0
+30/03/2025,South,Backpack,3600,6,612.0
+30/03/2025,East,Notebook,1600,8,304.0
+30/03/2025,West,Desk Lamp,300,1,45.0
+31/03/2025,North,Backpack,4250,7,637.5
+31/03/2025,South,Notebook,1850,9,314.5
+31/03/2025,East,Desk Lamp,650,2,123.5
+31/03/2025,West,USB Hub,1650,4,247.5
+01/04/2025,North,Notebook,300,1,45.0
+01/04/2025,South,Desk Lamp,1000,3,170.0
+01/04/2025,East,USB Hub,2100,5,399.0
+01/04/2025,West,Office Chair,3600,7,540.0
+02/04/2025,North,Desk Lamp,1350,4,202.5
+02/04/2025,South,USB Hub,2550,6,433.5
+02/04/2025,East,Office Chair,4150,8,788.5
+02/04/2025,West,Backpack,750,1,112.5
+03/04/2025,North,USB Hub,3000,7,450.0
+03/04/2025,South,Office Chair,4700,9,799.0
+03/04/2025,East,Backpack,1400,2,266.0
+03/04/2025,West,Notebook,1000,4,150.0
+04/04/2025,North,Office Chair,750,1,112.5
+04/04/2025,South,Backpack,2050,3,348.5
+04/04/2025,East,Notebook,1250,5,237.5
+04/04/2025,West,Desk Lamp,2350,7,352.5
+05/04/2025,North,Backpack,2700,4,405.0
+05/04/2025,South,Notebook,1500,6,255.0
+05/04/2025,East,Desk Lamp,2700,8,513.0
+05/04/2025,West,USB Hub,700,1,105.0
+06/04/2025,North,Notebook,1750,7,262.5
+06/04/2025,South,Desk Lamp,3050,9,518.5
+06/04/2025,East,USB Hub,1150,2,218.5
+06/04/2025,West,Office Chair,2350,4,352.5
+07/04/2025,North,Desk Lamp,300,1,45.0
+07/04/2025,South,USB Hub,1200,3,204.0
+07/04/2025,East,Office Chair,2500,5,475.0
+07/04/2025,West,Backpack,4200,7,630.0
+08/04/2025,North,USB Hub,1650,4,247.5
+08/04/2025,South,Office Chair,3050,6,518.5
+08/04/2025,East,Backpack,4850,8,921.5
+08/04/2025,West,Notebook,250,1,37.5
+09/04/2025,North,Office Chair,3600,7,540.0
+09/04/2025,South,Backpack,5500,9,935.0
+09/04/2025,East,Notebook,500,2,95.0
+09/04/2025,West,Desk Lamp,1300,4,195.0
+10/04/2025,North,Backpack,750,1,112.5
+10/04/2025,South,Notebook,750,3,127.5
+10/04/2025,East,Desk Lamp,1650,5,313.5
+10/04/2025,West,USB Hub,2950,7,442.5
+11/04/2025,North,Notebook,1000,4,150.0
+11/04/2025,South,Desk Lamp,2000,6,340.0
+11/04/2025,East,USB Hub,3400,8,646.0
+11/04/2025,West,Office Chair,700,1,105.0
+12/04/2025,North,Desk Lamp,2350,7,352.5
+12/04/2025,South,USB Hub,3850,9,654.5
+12/04/2025,East,Office Chair,1250,2,237.5
+12/04/2025,West,Backpack,2650,4,397.5
+13/04/2025,North,USB Hub,700,1,105.0
+13/04/2025,South,Office Chair,1800,3,306.0
+13/04/2025,East,Backpack,3300,5,627.0
+13/04/2025,West,Notebook,1700,7,255.0
+14/04/2025,North,Office Chair,2350,4,352.5
+14/04/2025,South,Backpack,3950,6,671.5
+14/04/2025,East,Notebook,1950,8,370.5
+14/04/2025,West,Desk Lamp,650,1,97.5
+15/04/2025,North,Backpack,4200,7,630.0
+15/04/2025,South,Notebook,1800,9,306.0
+15/04/2025,East,Desk Lamp,600,2,114.0
+15/04/2025,West,USB Hub,1600,4,240.0
+16/04/2025,North,Notebook,250,1,37.5
+16/04/2025,South,Desk Lamp,950,3,161.5
+16/04/2025,East,USB Hub,2050,5,389.5
+16/04/2025,West,Office Chair,3550,7,532.5
+17/04/2025,North,Desk Lamp,1300,4,195.0
+17/04/2025,South,USB Hub,2500,6,425.0
+17/04/2025,East,Office Chair,4100,8,779.0
+17/04/2025,West,Backpack,700,1,105.0
+18/04/2025,North,USB Hub,2950,7,442.5
+18/04/2025,South,Office Chair,4650,9,790.5
+18/04/2025,East,Backpack,1350,2,256.5
+18/04/2025,West,Notebook,950,4,142.5
+19/04/2025,North,Office Chair,700,1,105.0
+19/04/2025,South,Backpack,2000,3,340.0
+19/04/2025,East,Notebook,1200,5,228.0
+19/04/2025,West,Desk Lamp,2300,7,345.0
+20/04/2025,North,Backpack,2650,4,397.5
+20/04/2025,South,Notebook,1450,6,246.5
+20/04/2025,East,Desk Lamp,2650,8,503.5
+20/04/2025,West,USB Hub,650,1,97.5
+21/04/2025,North,Notebook,1700,7,255.0
+21/04/2025,South,Desk Lamp,3000,9,510.0
+21/04/2025,East,USB Hub,1100,2,209.0
+21/04/2025,West,Office Chair,2300,4,345.0
+22/04/2025,North,Desk Lamp,650,1,97.5
+22/04/2025,South,USB Hub,1550,3,263.5
+22/04/2025,East,Office Chair,2850,5,541.5
+22/04/2025,West,Backpack,4550,7,682.5
+23/04/2025,North,USB Hub,1600,4,240.0
+23/04/2025,South,Office Chair,3000,6,510.0
+23/04/2025,East,Backpack,4800,8,912.0
+23/04/2025,West,Notebook,200,1,30.0
+24/04/2025,North,Office Chair,3550,7,532.5
+24/04/2025,South,Backpack,5450,9,926.5
+24/04/2025,East,Notebook,450,2,85.5
+24/04/2025,West,Desk Lamp,1250,4,187.5
+25/04/2025,North,Backpack,700,1,105.0
+25/04/2025,South,Notebook,700,3,119.0
+25/04/2025,East,Desk Lamp,1600,5,304.0
+25/04/2025,West,USB Hub,2900,7,435.0
+26/04/2025,North,Notebook,950,4,142.5
+26/04/2025,South,Desk Lamp,1950,6,331.5
+26/04/2025,East,USB Hub,3350,8,636.5
+26/04/2025,West,Office Chair,650,1,97.5
+27/04/2025,North,Desk Lamp,2300,7,345.0
+27/04/2025,South,USB Hub,3800,9,646.0
+27/04/2025,East,Office Chair,1200,2,228.0
+27/04/2025,West,Backpack,2600,4,390.0
+28/04/2025,North,USB Hub,650,1,97.5
+28/04/2025,South,Office Chair,1750,3,297.5
+28/04/2025,East,Backpack,3250,5,617.5
+28/04/2025,West,Notebook,1650,7,247.5
+29/04/2025,North,Office Chair,2300,4,345.0
+29/04/2025,South,Backpack,3900,6,663.0
+29/04/2025,East,Notebook,1900,8,361.0
+29/04/2025,West,Desk Lamp,600,1,90.0
+30/04/2025,North,Backpack,4550,7,682.5
+30/04/2025,South,Notebook,2150,9,365.5
+30/04/2025,East,Desk Lamp,950,2,180.5
+30/04/2025,West,USB Hub,1950,4,292.5
